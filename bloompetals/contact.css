@@ -1,0 +1,86 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f8f6f4;
+    color: #333333;
+}
+
+header {
+    background-color: white;
+    padding: 20px 40px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333333;
+}
+
+nav a:hover {
+    color: #b47b8c;
+}
+
+.contact-section {
+    max-width: 600px;
+    margin: 60px auto;
+    padding: 30px;
+}
+
+.contact-section h1 {
+    text-align: center;
+    font-size: 32px;
+}
+
+.contact-section p {
+    text-align: center;
+    color: #777777;
+    margin-bottom: 30px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input,
+textarea {
+    padding: 12px;
+    border: 1px solid #dddddd;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+}
+
+textarea {
+    resize: vertical;
+}
+
+button {
+    margin-top: 15px;
+    padding: 12px;
+    background-color: #b47b8c;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #966273;
+}
+
+footer {
+    background-color: #eeeeee;
+    text-align: center;
+    padding: 20px;
+}
